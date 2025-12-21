@@ -78,12 +78,14 @@ const BubbleSortVisualizer: FC = () => {
         if (arr[j] < arr[j - 1]) {
           setMessage(`Troca: ${arr[j]} é menor que ${arr[j - 1]}`)
           setSwappingIndices([j - 1, j])
-          await sleep(1000)
+          await sleep(300)
 
           const temp = arr[j]
           arr[j] = arr[j - 1]
           arr[j - 1] = temp
           setNumbers([...arr])
+
+          await sleep(700)
 
           await sleep(1000)
           setSwappingIndices([])
