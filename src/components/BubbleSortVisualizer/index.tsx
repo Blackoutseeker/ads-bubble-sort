@@ -73,19 +73,19 @@ const BubbleSortVisualizer: FC = () => {
       for (let j = len - 1; j > i; j--) {
         setComparingIndices([j - 1, j])
         setMessage(`Comparando ${arr[j - 1]} e ${arr[j]}`)
-        await sleep(800)
+        await sleep(1600)
 
         if (arr[j] < arr[j - 1]) {
           setMessage(`Troca: ${arr[j]} é menor que ${arr[j - 1]}`)
           setSwappingIndices([j - 1, j])
-          await sleep(600)
+          await sleep(1000)
 
           const temp = arr[j]
           arr[j] = arr[j - 1]
           arr[j - 1] = temp
           setNumbers([...arr])
 
-          await sleep(600)
+          await sleep(1000)
           setSwappingIndices([])
         }
       }
